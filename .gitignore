@@ -24,6 +24,7 @@ Elseiver_EAAI/
 elsevier_eaai/
 Updated_significant/manuscript/
 manuscript/
+submission_packages/
 
 # LaTeX Auxiliary Files
 *.aux
@@ -38,6 +39,15 @@ scratch/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Datasets (never commit raw EEG/ECoG/RF binaries)
+data/
+*.edf
+*.seizures
+*.pkl
+*.mat
+*.h5
+*.hdf5
 
 # OS / Editor Artifacts
 .DS_Store

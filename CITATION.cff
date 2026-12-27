@@ -1,34 +1,33 @@
 cff-version: 1.2.0
 message: "If you use this research artifact, empirical benchmarks, or software framework, please cite it as below."
-title: "Hydro-Quantum Graph Network (HQGN): Vorticity-Aware Open Quantum Markov Dynamics and Thermodynamic Invariant Collapse for Robust Spatio-Temporal Telemetry Sensing"
+title: "HQGWN: Magnetic-Laplacian Dissipative Graph Diffusion Networks with Trace-Preserving Kraus Updates and Bures Readout for Multi-Channel Signal Classification"
 authors:
   - family-names: "Chandel"
     given-names: "Vishal"
     email: "vishal442005@outlook.com"
     affiliation: "Department of Electronics and Communication Engineering"
     orcid: "https://orcid.org/0009-0006-0552-8551"
-version: "1.1.0"
-date-released: "2026-11-05"
+version: "3.0.0"
+date-released: "2026-12-27"
 license: "Apache-2.0"
 repository-code: "https://github.com/Vishal442005/Hydro-Quantum-Graph-Walk-Network"
 url: "https://github.com/Vishal442005/Hydro-Quantum-Graph-Walk-Network"
 keywords:
-  - "hydrodynamics"
-  - "open quantum systems"
+  - "magnetic laplacian"
+  - "dissipative graph diffusion"
   - "lindblad master equation"
-  - "quantum graph walk"
+  - "bures distance"
   - "von neumann entropy"
-  - "biomedical telemetry"
-  - "epilepsy ecog"
+  - "clinical eeg"
   - "brain-computer interface"
-  - "pattern recognition"
+  - "rf modulation recognition"
 preferred-citation:
   type: article
   authors:
     - family-names: "Chandel"
       given-names: "Vishal"
       orcid: "https://orcid.org/0009-0006-0552-8551"
-  title: "Hydro-Quantum Graph Network (HQGN): Vorticity-Aware Open Quantum Markov Dynamics and Thermodynamic Invariant Collapse for Robust Spatio-Temporal Telemetry Sensing"
-  journal: "Pattern Recognition"
+  title: "HQGWN: Magnetic-Laplacian Dissipative Graph Diffusion Networks with Trace-Preserving Kraus Updates and Bures Readout for Multi-Channel Signal Classification"
+  journal: "Under Review"
   year: 2026
-  month: 11
+  month: 12

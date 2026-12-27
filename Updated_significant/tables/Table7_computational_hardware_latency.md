@@ -1,10 +1,10 @@
-# Table 7: Computational Complexity, Parameters, FLOPs, and Hardware Latency
+# Table 7: Measured Operator Scaling (Exact eigh vs Krylov-Lanczos)
 
-| Model Paradigm | Time Complexity | Parameters (k) | FLOPs (M) | CPU Latency (i7-12700H) | Edge GPU Latency (Jetson/RTX) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Dense 1D-CNN *(Schirrmeister 2017)* | $\mathcal{O}(M \cdot L \cdot K)$ | 142.5 k | 18.4 M | .68$ ms | .18$ ms |
-| Dynamic ST-GCN *(Hajisafi 2024)* | $\mathcal{O}(M^2 L + M d^2)$ | 284.1 k | 36.8 M | .52$ ms | .35$ ms |
-| Unitary CTQW-GNN *(Zhan 2026)* | $\mathcal{O}(M^3 + M^2 d)$ | 198.0 k | 52.1 M | .98$ ms | .78$ ms |
-| Dissipative OQW *(Linck 2026)* | $\mathcal{O}(M^3 K_{\text{lind}})$ | 215.4 k | 61.4 M | .29$ ms | .65$ ms |
-| Riemannian Covariance *(Barachant 2012)* | $\mathcal{O}(M^3)$ (Log-Euclidean) | 12.8 k | 4.2 M | **.12$ ms** | **.08$ ms** |
-| **Proposed HQGN (Strang)** | $\mathcal{O}(M^2 + M K_{\text{krylov}})$ | **86.2 k** | **24.6 M** | **.84$ ms** | **.72$ ms** |
+| Channels (M) | Exact eigh (ms) | Krylov-Lanczos k=12 (ms) | Speedup | Relative Error |
+| :--- | :---: | :---: | :---: | :---: |
+| 4 | 0.247 | 0.096 | 2.58x | 6.98e-16 |
+| 18 | 0.054 | 0.263 | 0.20x | 1.18e-10 |
+| 22 | 0.071 | 0.255 | 0.28x | 1.84e-09 |
+| 32 | 0.342 | 0.264 | 1.29x | 1.34e-08 |
+| 64 | 1.094 | 1.501 | 0.73x | 2.21e-06 |
+| 128 | 12.627 | 1.376 | 9.18x | 2.52e-04 |

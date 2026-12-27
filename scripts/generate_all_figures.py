@@ -81,7 +81,11 @@ def save_fig(fig, base_name):
     print(f"Saved: {base_name}.png / .pdf to {OUTPUT_DIRS}")
 
 def _load_real_ecog():
-    vhdr = r"C:\Users\Visha\mne_data\MNE-epilepsy-ecog-data\sub-pt1\ses-presurgery\ieeg\sub-pt1_ses-presurgery_task-ictal_ieeg.vhdr"
+    from hqgwn.data.loaders import get_mne_data_dir
+    mne_root = get_mne_data_dir()
+    if mne_root is None:
+        raise FileNotFoundError("MNE_DATA directory not found; set MNE_DATA environment variable.")
+    vhdr = str(mne_root / "MNE-epilepsy-ecog-data" / "sub-pt1" / "ses-presurgery" / "ieeg" / "sub-pt1_ses-presurgery_task-ictal_ieeg.vhdr")
     raw = mne.io.read_raw_brainvision(vhdr, preload=True, verbose=False)
     data = raw.get_data()
     sfreq = raw.info['sfreq']  # 1000 Hz

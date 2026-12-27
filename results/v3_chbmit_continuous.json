@@ -1,0 +1,131 @@
+{
+  "ML-DGD-Net (Multi-Band)": {
+    "auroc": 0.6530479669631513,
+    "pr_auc": 0.2564110632710653,
+    "interictal_hours": 4.0,
+    "operating_curve": [
+      {
+        "threshold": 0.5,
+        "event_sens": 0.9661016949152542,
+        "fpr_per_hour": 568.25,
+        "epoch_sens": 0.5362134688691232
+      },
+      {
+        "threshold": 0.65,
+        "event_sens": 0.9491525423728814,
+        "fpr_per_hour": 443.0,
+        "epoch_sens": 0.4542566709021601
+      },
+      {
+        "threshold": 0.75,
+        "event_sens": 0.9152542372881356,
+        "fpr_per_hour": 366.75,
+        "epoch_sens": 0.3970775095298602
+      },
+      {
+        "threshold": 0.85,
+        "event_sens": 0.9152542372881356,
+        "fpr_per_hour": 288.25,
+        "epoch_sens": 0.32592121982210925
+      },
+      {
+        "threshold": 0.9,
+        "event_sens": 0.864406779661017,
+        "fpr_per_hour": 244.0,
+        "epoch_sens": 0.28144853875476494
+      },
+      {
+        "threshold": 0.95,
+        "event_sens": 0.8135593220338984,
+        "fpr_per_hour": 193.0,
+        "epoch_sens": 0.22554002541296062
+      }
+    ]
+  },
+  "ML-DGD-Net (q=0, Diss)": {
+    "auroc": 0.6346503953127205,
+    "pr_auc": 0.2398816122228551,
+    "interictal_hours": 4.0,
+    "operating_curve": [
+      {
+        "threshold": 0.5,
+        "event_sens": 0.9661016949152542,
+        "fpr_per_hour": 716.25,
+        "epoch_sens": 0.5870393900889453
+      },
+      {
+        "threshold": 0.65,
+        "event_sens": 0.9661016949152542,
+        "fpr_per_hour": 564.75,
+        "epoch_sens": 0.48030495552731894
+      },
+      {
+        "threshold": 0.75,
+        "event_sens": 0.9491525423728814,
+        "fpr_per_hour": 458.25,
+        "epoch_sens": 0.4110546378653113
+      },
+      {
+        "threshold": 0.85,
+        "event_sens": 0.9152542372881356,
+        "fpr_per_hour": 348.5,
+        "epoch_sens": 0.3195679796696315
+      },
+      {
+        "threshold": 0.9,
+        "event_sens": 0.8813559322033898,
+        "fpr_per_hour": 276.25,
+        "epoch_sens": 0.27636594663278274
+      },
+      {
+        "threshold": 0.95,
+        "event_sens": 0.8135593220338984,
+        "fpr_per_hour": 193.0,
+        "epoch_sens": 0.18424396442185514
+      }
+    ]
+  },
+  "EEGNet": {
+    "auroc": 0.7113949774107017,
+    "pr_auc": 0.3742802686962173,
+    "interictal_hours": 4.0,
+    "operating_curve": [
+      {
+        "threshold": 0.5,
+        "event_sens": 0.9491525423728814,
+        "fpr_per_hour": 520.5,
+        "epoch_sens": 0.5972045743329097
+      },
+      {
+        "threshold": 0.65,
+        "event_sens": 0.8813559322033898,
+        "fpr_per_hour": 410.0,
+        "epoch_sens": 0.5330368487928844
+      },
+      {
+        "threshold": 0.75,
+        "event_sens": 0.8305084745762712,
+        "fpr_per_hour": 335.5,
+        "epoch_sens": 0.4834815756035578
+      },
+      {
+        "threshold": 0.85,
+        "event_sens": 0.7288135593220338,
+        "fpr_per_hour": 249.25,
+        "epoch_sens": 0.41296060991105465
+      },
+      {
+        "threshold": 0.9,
+        "event_sens": 0.6779661016949152,
+        "fpr_per_hour": 202.25,
+        "epoch_sens": 0.3678526048284625
+      },
+      {
+        "threshold": 0.95,
+        "event_sens": 0.6271186440677966,
+        "fpr_per_hour": 135.0,
+        "epoch_sens": 0.283989834815756
+      }
+    ]
+  }
+}

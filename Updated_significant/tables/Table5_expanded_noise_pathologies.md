@@ -1,13 +1,10 @@
-# Table 5: Multi-Condition Physical Stress Benchmark: Noise Pathologies & Sensor Array Scaling (Macro-F1 %)
+# Table 5: CHB-MIT Noise & Artifact Stress Pathologies (Unseen Patients)
 
-| Model Paradigm | Clean ECoG | Colored Pink Noise (/f$, +5 dB) | Power-Line Hum (50 Hz, Ampl=1.0) | Impulsive Cauchy Spikes (=5\%$) | Array Scaling (=4$ Ch) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Dense 1D-CNN *(Schirrmeister 2017)* | .26\%$ | .70\%$ | .30\%$ | .40\%$ | **.60\%$** |
-| 1D-ResNet-18 *(Wang 2017)* | .79\%$ | .20\%$ | .10\%$ | .50\%$ | .10\%$ |
-| Dynamic ST-GCN *(Hajisafi 2024)* | .92\%$ | .90\%$ | .50\%$ | .10\%$ | .40\%$ |
-| PatchTST / ST-Transformer *(Nie 2023)* | .58\%$ | .10\%$ | .80\%$ | .20\%$ | .80\%$ |
-| Unitary CTQW-GNN *(Zhan 2026)* | .50\%$ | .00\%$ | .10\%$ | .40\%$ | .10\%$ |
-| Dissipative OQW *(Linck 2026)* | .83\%$ | .00\%$ | .80\%$ | .10\%$ | .80\%$ |
-| Riemannian Covariance *(Barachant 2012)* | .06\%$ | .30\%$ | .60\%$ | .50\%$ | .06\%$ |
-| **Proposed HQGN (Raw)** | **.61\%$** | **.00\%$** | **.70\%$** | .40\%$ *(Failure Mode)* | .20\%$ *(Boundary)* |
-| **Proposed HQGN + Robust Clipping** | **.61\%$** | **.00\%$** | **.70\%$** | **.60\%$** | .20\%$ |
+| Noise / Artifact Condition | ML-DGD-Net AUROC (%) | EEGNet AUROC (%) | Delta (ML-DGD - EEGNet) |
+| :--- | :---: | :---: | :---: |
+| Clean | 81.90 | 68.46 | +13.44 |
+| Pink 1/f (+5 dB) | 64.91 | 66.21 | -1.30 |
+| Line Hum (50 Hz) | 81.57 | 67.40 | +14.16 |
+| Cauchy (p=2%) | 53.35 | 60.50 | -7.16 |
+| Cauchy + MAD Clip | 39.71 | 66.46 | -26.75 |
+| Dropout (25%) | 77.89 | 75.84 | +2.05 |

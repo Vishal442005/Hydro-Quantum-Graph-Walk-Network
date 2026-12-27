@@ -1,10 +1,13 @@
-# Table 3: Cross-Domain Multi-Telemetry Macro-F1 (%) Benchmarks (5-Fold Stratified Cross-Validation)
+# Table 3: Multi-Domain Cross-Paradigm Evaluation (Acc % / AUROC %)
 
-| Model Paradigm | Domain 1: Clinical ECoG (16 Ch) | Domain 2: Scalp BCI (16 Ch) | Domain 3: Multipath RF (16 Ch) | Mean Latency (ms) |
-| :--- | :---: | :---: | :---: | :---: |
-| Dense 1D-CNN *(Schirrmeister et al. 2017)* | .26 \pm 2.72\%$ | .59 \pm 4.92\%$ | .24 \pm 5.48\%$ | .71$ ms |
-| Dynamic ST-GCN *(Hajisafi et al. 2024)* | .92 \pm 2.58\%$ | .15 \pm 6.74\%$ | .40 \pm 4.20\%$ | .48$ ms |
-| Unitary CTQW-GNN *(Zhan et al. 2026)* | .50 \pm 3.35\%$ | .65 \pm 4.17\%$ | .96 \pm 4.53\%$ | .23$ ms |
-| Dissipative OQW *(Linck et al. 2026)* | .83 \pm 1.78\%$ | .71 \pm 4.30\%$ | .01 \pm 2.31\%$ | .33$ ms |
-| Riemannian Covariance *(Barachant et al. 2012)* | .06 \pm 0.65\%$ | .53 \pm 5.35\%$ | .96 \pm 4.20\%$ | **.12$ ms** |
-| **Proposed HQGN** | **.61 \pm 3.26\%$** | **.98 \pm 4.25\%$** | **.65 \pm 3.61\%$** | .98$ ms |
+| Model | CHB-MIT | Siena (9-Fold LOPO) | BNCI 2014-001 Binary+EA (LOSO) | BNCI 2014-001 4-Class+EA (LOSO) | BNCI 2014-004+EA (LOSO) | EEGBCI 30-Subj+EA (6-Fold) | RadioML 2016.10a |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ML-DGD-Net (Multi-Band) | 72.3 / 79.2 | 64.2 / 70.6 | 49.7 / 50.5 | 25.7 / 50.7 | 49.5 / 48.4 | 50.7 / 51.7 | 46.8 / 90.4 |
+| ML-DGD-Net (q=0, Diss) | 72.1 / 79.0 | 67.6 / 76.7 | 50.0 / 49.6 | 25.3 / 50.7 | 50.0 / 50.0 | 50.6 / 49.5 | 47.5 / 90.5 |
+| MagNet | 70.2 / 77.6 | 55.5 / 59.2 | 49.6 / 50.2 | 26.9 / 52.0 | 48.9 / 48.2 | 49.3 / 49.2 | 43.0 / 88.9 |
+| Dir-GNN | 72.0 / 78.2 | 66.2 / 72.9 | 49.8 / 51.2 | 25.6 / 54.5 | 50.6 / 49.8 | 49.2 / 50.4 | 41.7 / 87.8 |
+| SigMaNet | 72.2 / 75.1 | 51.5 / 63.8 | 50.2 / 50.7 | 26.5 / 51.3 | 50.4 / 49.9 | 49.0 / 48.8 | 44.1 / 89.4 |
+| ST-GCN | 59.6 / 72.9 | 63.0 / 70.7 | 50.4 / 48.2 | 25.8 / 54.4 | 49.4 / 48.9 | 50.4 / 48.7 | - |
+| EEGNet | 67.8 / 71.6 | 65.1 / 75.2 | 68.7 / 76.6 | 46.2 / 72.5 | 50.3 / 51.0 | 58.4 / 61.1 | - |
+| ShallowConvNet | 65.7 / 71.2 | 59.7 / 74.3 | 68.2 / 75.7 | 46.3 / 73.7 | 50.8 / 51.2 | 59.1 / 62.2 | - |
+| Riemann-TSM | 69.9 / 74.6 | 64.6 / 64.5 | 59.0 / 62.7 | 33.4 / 60.1 | 50.0 / 50.2 | 53.9 / 57.0 | - |

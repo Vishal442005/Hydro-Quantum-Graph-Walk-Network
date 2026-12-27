@@ -59,7 +59,11 @@ def load_domain1_epilepsy_ecog():
     Class 0: Pre-ictal / interictal baseline (t = 10s to 65s)
     Class 1: Ictal clinical seizure discharge (t = 76s to 135s)
     """
-    vhdr = r"C:\Users\Visha\mne_data\MNE-epilepsy-ecog-data\sub-pt1\ses-presurgery\ieeg\sub-pt1_ses-presurgery_task-ictal_ieeg.vhdr"
+    from hqgwn.data.loaders import get_mne_data_dir
+    mne_root = get_mne_data_dir()
+    if mne_root is None:
+        raise FileNotFoundError("MNE_DATA directory not found; set MNE_DATA environment variable.")
+    vhdr = str(mne_root / "MNE-epilepsy-ecog-data" / "sub-pt1" / "ses-presurgery" / "ieeg" / "sub-pt1_ses-presurgery_task-ictal_ieeg.vhdr")
     raw = mne.io.read_raw_brainvision(vhdr, preload=True, verbose=False)
     data = raw.get_data()
     sfreq = raw.info['sfreq']  # 1000 Hz
@@ -84,7 +88,11 @@ def load_domain2_bci_motor_imagery():
     Class 1: Right Hand Motor Imagery
     """
     b, a = butter(4, [8.0 / 125.0, 30.0 / 125.0], btype='bandpass')
-    mat_path = r"C:\Users\Visha\mne_data\MNE-bnci-data\~bci\database\001-2014\A01T.mat"
+    from hqgwn.data.loaders import get_mne_data_dir
+    mne_root = get_mne_data_dir()
+    if mne_root is None:
+        raise FileNotFoundError("MNE_DATA directory not found; set MNE_DATA environment variable.")
+    mat_path = str(mne_root / "MNE-bnci-data" / "~bci" / "database" / "001-2014" / "A01T.mat")
     mat = sio.loadmat(mat_path)
     data = mat['data']
     trials_all, labels_all = [], []

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hqgwn"
-version = "1.1.0"
-description = "Hydro-Quantum Graph Networks: Navier-Stokes Vorticity, Open-System Lindblad Quantum Walks, and Von Neumann Entropy Collapse"
+version = "3.0.0"
+description = "Magnetic-Laplacian Dissipative Graph Diffusion Networks with Trace-Preserving Kraus Updates and Bures Readout"
 readme = "README.md"
 authors = [
     { name = "Vishal Chandel", email = "vishal442005@outlook.com" }

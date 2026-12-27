@@ -1,0 +1,618 @@
+{
+  "CHB-MIT (12-Fold LOPO)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 28.276845251782053,
+    "friedman_p": 0.005038502073121874,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 6.083333333333333,
+      "ML-DGD-Net (q=0, Diss)": 5.583333333333333,
+      "MagNet": 6.958333333333333,
+      "Dir-GNN": 6.625,
+      "SigMaNet": 6.333333333333333,
+      "ST-GCN": 9.875,
+      "EEGNet": 6.333333333333333,
+      "ShallowConvNet": 7.833333333333333,
+      "HQGWN-HGB (Hybrid)": 3.0833333333333335,
+      "FB-Riemann-TSM": 8.583333333333334,
+      "Riemann-TSM": 6.625,
+      "Riemann-MDM": 8.5,
+      "CSP+LDA": 8.583333333333334
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 0.556640625,
+        "p_holm": 1.0,
+        "diff_acc": 0.0021041333053021527,
+        "cliffs_delta": 0.013888888888888888
+      },
+      "MagNet": {
+        "p_raw": 0.4697265625,
+        "p_holm": 1.0,
+        "diff_acc": 0.020961473656758906,
+        "cliffs_delta": 0.18055555555555555
+      },
+      "Dir-GNN": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": 0.00283226830626541,
+        "cliffs_delta": 0.041666666666666664
+      },
+      "SigMaNet": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": 0.001276556337373271,
+        "cliffs_delta": -0.013888888888888888
+      },
+      "ST-GCN": {
+        "p_raw": 0.00927734375,
+        "p_holm": 0.111328125,
+        "diff_acc": 0.12655457954845897,
+        "cliffs_delta": 0.5138888888888888
+      },
+      "EEGNet": {
+        "p_raw": 0.5693359375,
+        "p_holm": 1.0,
+        "diff_acc": 0.045400617127335646,
+        "cliffs_delta": 0.1597222222222222
+      },
+      "ShallowConvNet": {
+        "p_raw": 0.1962890625,
+        "p_holm": 1.0,
+        "diff_acc": 0.0661012544187796,
+        "cliffs_delta": 0.3888888888888889
+      },
+      "HQGWN-HGB (Hybrid)": {
+        "p_raw": 0.0625,
+        "p_holm": 0.625,
+        "diff_acc": -0.04767896394570916,
+        "cliffs_delta": -0.2777777777777778
+      },
+      "FB-Riemann-TSM": {
+        "p_raw": 0.12939453125,
+        "p_holm": 1.0,
+        "diff_acc": 0.07559792795649295,
+        "cliffs_delta": 0.375
+      },
+      "Riemann-TSM": {
+        "p_raw": 0.4697265625,
+        "p_holm": 1.0,
+        "diff_acc": 0.02390985665753406,
+        "cliffs_delta": 0.09722222222222222
+      },
+      "Riemann-MDM": {
+        "p_raw": 0.02099609375,
+        "p_holm": 0.23095703125,
+        "diff_acc": 0.08464558220466718,
+        "cliffs_delta": 0.4583333333333333
+      },
+      "CSP+LDA": {
+        "p_raw": 0.12939453125,
+        "p_holm": 1.0,
+        "diff_acc": 0.06626363204954955,
+        "cliffs_delta": 0.4722222222222222
+      }
+    }
+  },
+  "Siena (9-Fold LOPO)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 16.950420954162773,
+    "friedman_p": 0.15147184595983867,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 5.444444444444445,
+      "ML-DGD-Net (q=0, Diss)": 5.333333333333333,
+      "MagNet": 9.333333333333334,
+      "Dir-GNN": 5.277777777777778,
+      "SigMaNet": 9.5,
+      "ST-GCN": 6.722222222222222,
+      "EEGNet": 6.222222222222222,
+      "ShallowConvNet": 7.444444444444445,
+      "HQGWN-HGB (Hybrid)": 8.88888888888889,
+      "FB-Riemann-TSM": 5.611111111111111,
+      "Riemann-TSM": 6.333333333333333,
+      "Riemann-MDM": 6.777777777777778,
+      "CSP+LDA": 8.11111111111111
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 0.30078125,
+        "p_holm": 1.0,
+        "diff_acc": -0.03480217431233351,
+        "cliffs_delta": -0.16049382716049382
+      },
+      "MagNet": {
+        "p_raw": 0.09765625,
+        "p_holm": 1.0,
+        "diff_acc": 0.08686150632735483,
+        "cliffs_delta": 0.3333333333333333
+      },
+      "Dir-GNN": {
+        "p_raw": 0.7421875,
+        "p_holm": 1.0,
+        "diff_acc": -0.020078133135613598,
+        "cliffs_delta": -0.09876543209876543
+      },
+      "SigMaNet": {
+        "p_raw": 0.0546875,
+        "p_holm": 0.65625,
+        "diff_acc": 0.12686809126447415,
+        "cliffs_delta": 0.38271604938271603
+      },
+      "ST-GCN": {
+        "p_raw": 0.8125,
+        "p_holm": 1.0,
+        "diff_acc": 0.01190384683499864,
+        "cliffs_delta": -0.012345679012345678
+      },
+      "EEGNet": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": -0.009306302765142363,
+        "cliffs_delta": -0.024691358024691357
+      },
+      "ShallowConvNet": {
+        "p_raw": 0.546875,
+        "p_holm": 1.0,
+        "diff_acc": 0.04501239466652293,
+        "cliffs_delta": 0.12345679012345678
+      },
+      "HQGWN-HGB (Hybrid)": {
+        "p_raw": 0.1640625,
+        "p_holm": 1.0,
+        "diff_acc": 0.10463087313886922,
+        "cliffs_delta": 0.2345679012345679
+      },
+      "FB-Riemann-TSM": {
+        "p_raw": 0.91015625,
+        "p_holm": 1.0,
+        "diff_acc": 0.01630644275661708,
+        "cliffs_delta": -0.06172839506172839
+      },
+      "Riemann-TSM": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": -0.0045790585076453515,
+        "cliffs_delta": -0.06172839506172839
+      },
+      "Riemann-MDM": {
+        "p_raw": 0.640625,
+        "p_holm": 1.0,
+        "diff_acc": 0.02771442576028108,
+        "cliffs_delta": 0.07407407407407407
+      },
+      "CSP+LDA": {
+        "p_raw": 0.15625,
+        "p_holm": 1.0,
+        "diff_acc": 0.09270882613922023,
+        "cliffs_delta": 0.3333333333333333
+      }
+    }
+  },
+  "BNCI 2014-001 Binary+EA (LOSO)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 86.22783251231529,
+    "friedman_p": 2.6417564132434294e-13,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 10.555555555555555,
+      "ML-DGD-Net (q=0, Diss)": 9.88888888888889,
+      "MagNet": 10.444444444444445,
+      "Dir-GNN": 9.555555555555555,
+      "SigMaNet": 10.555555555555555,
+      "ST-GCN": 9.277777777777779,
+      "EEGNet": 2.2777777777777777,
+      "ShallowConvNet": 1.6111111111111112,
+      "HQGWN-HGB (Hybrid)": 9.38888888888889,
+      "FB-Riemann-TSM": 5.5,
+      "Riemann-TSM": 4.333333333333333,
+      "Riemann-MDM": 3.9444444444444446,
+      "CSP+LDA": 3.6666666666666665
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 0.8203125,
+        "p_holm": 1.0,
+        "diff_acc": -0.003472222222222222,
+        "cliffs_delta": -0.12345679012345678
+      },
+      "MagNet": {
+        "p_raw": 0.88671875,
+        "p_holm": 1.0,
+        "diff_acc": 0.0007716049382716022,
+        "cliffs_delta": 0.04938271604938271
+      },
+      "Dir-GNN": {
+        "p_raw": 0.5234375,
+        "p_holm": 1.0,
+        "diff_acc": -0.0015432098765432167,
+        "cliffs_delta": -0.07407407407407407
+      },
+      "SigMaNet": {
+        "p_raw": 0.671875,
+        "p_holm": 1.0,
+        "diff_acc": -0.005401234567901246,
+        "cliffs_delta": -0.04938271604938271
+      },
+      "ST-GCN": {
+        "p_raw": 0.734375,
+        "p_holm": 1.0,
+        "diff_acc": -0.007330246913580246,
+        "cliffs_delta": -0.1728395061728395
+      },
+      "EEGNet": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.19020061728395057,
+        "cliffs_delta": -0.9629629629629629
+      },
+      "ShallowConvNet": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.18518518518518523,
+        "cliffs_delta": -1.0
+      },
+      "HQGWN-HGB (Hybrid)": {
+        "p_raw": 0.21484375,
+        "p_holm": 1.0,
+        "diff_acc": -0.003858024691358023,
+        "cliffs_delta": -0.09876543209876543
+      },
+      "FB-Riemann-TSM": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.0625,
+        "cliffs_delta": -0.8765432098765432
+      },
+      "Riemann-TSM": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.09297839506172839,
+        "cliffs_delta": -0.8888888888888888
+      },
+      "Riemann-MDM": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.11226851851851853,
+        "cliffs_delta": -0.8518518518518519
+      },
+      "CSP+LDA": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.10995370370370369,
+        "cliffs_delta": -0.9506172839506173
+      }
+    }
+  },
+  "BNCI 2014-001 4-Class+EA (LOSO)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 85.97426470588236,
+    "friedman_p": 2.95609403982748e-13,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 10.11111111111111,
+      "ML-DGD-Net (q=0, Diss)": 11.166666666666666,
+      "MagNet": 9.5,
+      "Dir-GNN": 10.166666666666666,
+      "SigMaNet": 9.055555555555555,
+      "ST-GCN": 9.833333333333334,
+      "EEGNet": 1.9444444444444444,
+      "ShallowConvNet": 1.5,
+      "HQGWN-HGB (Hybrid)": 9.5,
+      "FB-Riemann-TSM": 5.388888888888889,
+      "Riemann-TSM": 5.277777777777778,
+      "Riemann-MDM": 3.3333333333333335,
+      "CSP+LDA": 4.222222222222222
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 0.32421875,
+        "p_holm": 1.0,
+        "diff_acc": 0.004822530864197526,
+        "cliffs_delta": 0.2962962962962963
+      },
+      "MagNet": {
+        "p_raw": 0.203125,
+        "p_holm": 1.0,
+        "diff_acc": -0.01195987654320989,
+        "cliffs_delta": -0.14814814814814814
+      },
+      "Dir-GNN": {
+        "p_raw": 0.8671875,
+        "p_holm": 1.0,
+        "diff_acc": 0.0009645061728395028,
+        "cliffs_delta": 0.07407407407407407
+      },
+      "SigMaNet": {
+        "p_raw": 0.42578125,
+        "p_holm": 1.0,
+        "diff_acc": -0.008101851851851867,
+        "cliffs_delta": -0.2962962962962963
+      },
+      "ST-GCN": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": -0.00019290123456790364,
+        "cliffs_delta": -0.012345679012345678
+      },
+      "EEGNet": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.20486111111111113,
+        "cliffs_delta": -1.0
+      },
+      "ShallowConvNet": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.20543981481481483,
+        "cliffs_delta": -1.0
+      },
+      "HQGWN-HGB (Hybrid)": {
+        "p_raw": 0.3671875,
+        "p_holm": 1.0,
+        "diff_acc": -0.007137345679012367,
+        "cliffs_delta": -0.2962962962962963
+      },
+      "FB-Riemann-TSM": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.06211419753086421,
+        "cliffs_delta": -0.9753086419753086
+      },
+      "Riemann-TSM": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.0767746913580247,
+        "cliffs_delta": -0.8888888888888888
+      },
+      "Riemann-MDM": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.10069444444444445,
+        "cliffs_delta": -0.9259259259259259
+      },
+      "CSP+LDA": {
+        "p_raw": 0.00390625,
+        "p_holm": 0.046875,
+        "diff_acc": -0.08564814814814817,
+        "cliffs_delta": -0.9753086419753086
+      }
+    }
+  },
+  "BNCI 2014-004+EA (LOSO)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 30.924784217016004,
+    "friedman_p": 0.0020227046499630146,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 8.222222222222221,
+      "ML-DGD-Net (q=0, Diss)": 7.333333333333333,
+      "MagNet": 9.666666666666666,
+      "Dir-GNN": 5.777777777777778,
+      "SigMaNet": 7.0,
+      "ST-GCN": 9.11111111111111,
+      "EEGNet": 6.888888888888889,
+      "ShallowConvNet": 5.888888888888889,
+      "HQGWN-HGB (Hybrid)": 4.388888888888889,
+      "FB-Riemann-TSM": 2.111111111111111,
+      "Riemann-TSM": 8.277777777777779,
+      "Riemann-MDM": 8.722222222222221,
+      "CSP+LDA": 7.611111111111111
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 0.4609375,
+        "p_holm": 1.0,
+        "diff_acc": -0.0053996592051287606,
+        "cliffs_delta": -0.04938271604938271
+      },
+      "MagNet": {
+        "p_raw": 0.3828125,
+        "p_holm": 1.0,
+        "diff_acc": 0.005346677947297133,
+        "cliffs_delta": 0.18518518518518517
+      },
+      "Dir-GNN": {
+        "p_raw": 0.21875,
+        "p_holm": 1.0,
+        "diff_acc": -0.011424801994977437,
+        "cliffs_delta": -0.25925925925925924
+      },
+      "SigMaNet": {
+        "p_raw": 0.359375,
+        "p_holm": 1.0,
+        "diff_acc": -0.009137323598107934,
+        "cliffs_delta": -0.2222222222222222
+      },
+      "ST-GCN": {
+        "p_raw": 0.9296875,
+        "p_holm": 1.0,
+        "diff_acc": 0.00045109609093096296,
+        "cliffs_delta": 0.12345679012345678
+      },
+      "EEGNet": {
+        "p_raw": 0.65234375,
+        "p_holm": 1.0,
+        "diff_acc": -0.007992912933573416,
+        "cliffs_delta": -0.2222222222222222
+      },
+      "ShallowConvNet": {
+        "p_raw": 0.1015625,
+        "p_holm": 1.0,
+        "diff_acc": -0.013765713598014947,
+        "cliffs_delta": -0.2345679012345679
+      },
+      "HQGWN-HGB (Hybrid)": {
+        "p_raw": 0.12890625,
+        "p_holm": 1.0,
+        "diff_acc": -0.020009754336379724,
+        "cliffs_delta": -0.49382716049382713
+      },
+      "FB-Riemann-TSM": {
+        "p_raw": 0.03125,
+        "p_holm": 0.375,
+        "diff_acc": -0.037571562790861046,
+        "cliffs_delta": -0.8271604938271605
+      },
+      "Riemann-TSM": {
+        "p_raw": 0.3125,
+        "p_holm": 1.0,
+        "diff_acc": -0.00547145442656279,
+        "cliffs_delta": -0.037037037037037035
+      },
+      "Riemann-MDM": {
+        "p_raw": 0.734375,
+        "p_holm": 1.0,
+        "diff_acc": -0.00459401610072405,
+        "cliffs_delta": 0.037037037037037035
+      },
+      "CSP+LDA": {
+        "p_raw": 0.49609375,
+        "p_holm": 1.0,
+        "diff_acc": -0.006613734477511568,
+        "cliffs_delta": -0.08641975308641975
+      }
+    }
+  },
+  "EEGBCI 30-Subj+EA (6-Fold)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 34.510383017997235,
+    "friedman_p": 0.0005601700977079693,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 8.333333333333334,
+      "ML-DGD-Net (q=0, Diss)": 8.25,
+      "MagNet": 10.5,
+      "Dir-GNN": 10.0,
+      "SigMaNet": 10.25,
+      "ST-GCN": 8.833333333333334,
+      "EEGNet": 3.1666666666666665,
+      "ShallowConvNet": 1.8333333333333333,
+      "HQGWN-HGB (Hybrid)": 6.0,
+      "FB-Riemann-TSM": 5.583333333333333,
+      "Riemann-TSM": 6.083333333333333,
+      "Riemann-MDM": 6.833333333333333,
+      "CSP+LDA": 5.333333333333333
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": 0.0002116402116402183,
+        "cliffs_delta": 0.19444444444444445
+      },
+      "MagNet": {
+        "p_raw": 0.21875,
+        "p_holm": 1.0,
+        "diff_acc": 0.013650793650793682,
+        "cliffs_delta": 0.2222222222222222
+      },
+      "Dir-GNN": {
+        "p_raw": 0.4375,
+        "p_holm": 1.0,
+        "diff_acc": 0.014232804232804264,
+        "cliffs_delta": 0.4444444444444444
+      },
+      "SigMaNet": {
+        "p_raw": 0.34375,
+        "p_holm": 1.0,
+        "diff_acc": 0.016455026455026472,
+        "cliffs_delta": 0.3611111111111111
+      },
+      "ST-GCN": {
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "diff_acc": 0.0026455026455026362,
+        "cliffs_delta": 0.19444444444444445
+      },
+      "EEGNet": {
+        "p_raw": 0.0625,
+        "p_holm": 0.6875,
+        "diff_acc": -0.0776190476190476,
+        "cliffs_delta": -0.5555555555555556
+      },
+      "ShallowConvNet": {
+        "p_raw": 0.03125,
+        "p_holm": 0.375,
+        "diff_acc": -0.08412698412698409,
+        "cliffs_delta": -1.0
+      },
+      "HQGWN-HGB (Hybrid)": {
+        "p_raw": 0.3125,
+        "p_holm": 1.0,
+        "diff_acc": -0.019365079365079335,
+        "cliffs_delta": -0.2222222222222222
+      },
+      "FB-Riemann-TSM": {
+        "p_raw": 0.21875,
+        "p_holm": 1.0,
+        "diff_acc": -0.03740740740740739,
+        "cliffs_delta": -0.4722222222222222
+      },
+      "Riemann-TSM": {
+        "p_raw": 0.15625,
+        "p_holm": 1.0,
+        "diff_acc": -0.032486772486772474,
+        "cliffs_delta": -0.5
+      },
+      "Riemann-MDM": {
+        "p_raw": 0.625,
+        "p_holm": 1.0,
+        "diff_acc": -0.020634920634920617,
+        "cliffs_delta": -0.25
+      },
+      "CSP+LDA": {
+        "p_raw": 0.15625,
+        "p_holm": 1.0,
+        "diff_acc": -0.04052910052910052,
+        "cliffs_delta": -0.6666666666666666
+      }
+    }
+  },
+  "RadioML 2016.10a (11 Classes)": {
+    "reference": "ML-DGD-Net (Multi-Band)",
+    "friedman_stat": 29.228571428571428,
+    "friedman_p": 5.5066601543927806e-05,
+    "avg_ranks": {
+      "ML-DGD-Net (Multi-Band)": 4.0,
+      "ML-DGD-Net (q=0, Diss)": 3.0,
+      "MagNet": 6.0,
+      "Dir-GNN": 6.8,
+      "SigMaNet": 5.2,
+      "ResNet1D-RF": 1.0,
+      "MCLDNN": 2.0
+    },
+    "pairwise_wilcoxon": {
+      "ML-DGD-Net (q=0, Diss)": {
+        "p_raw": 0.0625,
+        "p_holm": 0.375,
+        "diff_acc": -0.0071919191919191825,
+        "cliffs_delta": -0.68
+      },
+      "MagNet": {
+        "p_raw": 0.0625,
+        "p_holm": 0.375,
+        "diff_acc": 0.03737373737373738,
+        "cliffs_delta": 1.0
+      },
+      "Dir-GNN": {
+        "p_raw": 0.0625,
+        "p_holm": 0.375,
+        "diff_acc": 0.05119191919191921,
+        "cliffs_delta": 1.0
+      },
+      "SigMaNet": {
+        "p_raw": 0.0625,
+        "p_holm": 0.375,
+        "diff_acc": 0.026303030303030293,
+        "cliffs_delta": 1.0
+      },
+      "ResNet1D-RF": {
+        "p_raw": 0.0625,
+        "p_holm": 0.375,
+        "diff_acc": -0.12036363636363637,
+        "cliffs_delta": -1.0
+      },
+      "MCLDNN": {
+        "p_raw": 0.0625,
+        "p_holm": 0.375,
+        "diff_acc": -0.10820202020202019,
+        "cliffs_delta": -1.0
+      }
+    }
+  }
+}

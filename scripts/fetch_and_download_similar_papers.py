@@ -21,8 +21,14 @@ import tempfile
 import glob
 import time
 
-SEARCH_SCRIPT = r"C:\Users\Visha\.gemini\config\plugins\science\skills\literature_search_arxiv\scripts\search_arxiv.py"
-DOWNLOAD_SCRIPT = r"C:\Users\Visha\.gemini\config\plugins\science\skills\literature_search_arxiv\scripts\download_paper.py"
+SEARCH_SCRIPT = os.environ.get(
+    "ARXIV_SEARCH_SCRIPT",
+    os.path.join(os.path.expanduser("~"), ".gemini", "config", "plugins", "scientific-literature", "skills", "literature_search_arxiv", "scripts", "search_arxiv.py"),
+)
+DOWNLOAD_SCRIPT = os.environ.get(
+    "ARXIV_DOWNLOAD_SCRIPT",
+    os.path.join(os.path.expanduser("~"), ".gemini", "config", "plugins", "scientific-literature", "skills", "literature_search_arxiv", "scripts", "download_paper.py"),
+)
 OUTPUT_DIR = "related_papers"
 
 # Clean stale locks

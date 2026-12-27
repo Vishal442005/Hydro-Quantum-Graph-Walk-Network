@@ -75,3 +75,49 @@ def compute_class_prototypes(rho_list: np.ndarray, y: np.ndarray, eps_mix: float
             
         prototypes[c] = proto
     return prototypes
+
+
+def compute_bures_qkl_batch(
+    rho_batch: np.ndarray,
+    prototypes: dict,
+    sorted_classes: list,
+    eps: float = 1e-12,
+) -> np.ndarray:
+    """
+    Vectorized computation of [d_Bures(rho_i, proto_c), D_QKL(rho_i || proto_c)]
+    for all samples i in rho_batch (N, M, M) and all classes c in sorted_classes.
+    Returns array of shape (N, 2 * len(sorted_classes)).
+    """
+    N = rho_batch.shape[0]
+    C = len(sorted_classes)
+    out = np.zeros((N, 2 * C), dtype=float)
+
+    # Precompute spectral decomposition of rho_batch once
+    evals_r, evecs_r = np.linalg.eigh(rho_batch)
+    evals_r_clip = np.clip(np.real(evals_r), eps, 1.0)
+    evecs_r_adj = np.swapaxes(evecs_r.conj(), -1, -2)
+
+    # rho^(1/2) and ln(rho)
+    rho_half = evecs_r @ (np.sqrt(evals_r_clip)[:, :, None] * evecs_r_adj)
+    log_rho = evecs_r @ (np.log(evals_r_clip)[:, :, None] * evecs_r_adj)
+
+    for idx_c, c in enumerate(sorted_classes):
+        proto = prototypes[c]
+        log_proto = matrix_log(proto, eps=eps)
+
+        # Umegaki QKL: Re(Tr(rho @ (log_rho - log_proto)))
+        diff = log_rho - log_proto[None, :, :]
+        qkl = np.real(np.einsum("nij,nji->n", rho_batch, diff))
+        qkl = np.maximum(qkl, 0.0)
+
+        # Bures distance: sqrt(2 * (1 - Tr((rho^(1/2) proto rho^(1/2))^(1/2))))
+        inner = rho_half @ proto[None, :, :] @ rho_half
+        inner = 0.5 * (inner + np.swapaxes(inner.conj(), -1, -2))
+        inner_evals = np.clip(np.real(np.linalg.eigvalsh(inner)), eps, 1.0)
+        fidelity_root = np.clip(np.sum(np.sqrt(inner_evals), axis=1), 0.0, 1.0)
+        bures = np.sqrt(np.maximum(2.0 * (1.0 - fidelity_root), 0.0))
+
+        out[:, 2 * idx_c] = bures
+        out[:, 2 * idx_c + 1] = qkl
+
+    return out

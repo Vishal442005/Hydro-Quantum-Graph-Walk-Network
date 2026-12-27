@@ -19,13 +19,13 @@ def create_release():
         sys.exit(1)
 
     repo = "Vishal442005/Hydro-Quantum-Graph-Walk-Network"
-    tag = "v1.1.0"
-    release_name = "v1.1.0: Hydro-Quantum Graph Network (HQGN) - Pattern Recognition Research Artifact"
+    tag = "v3.0.0"
+    release_name = "v3.0.0: ML-DGD-Net / HQGWN - Magnetic-Laplacian Dissipative Graph Diffusion Network"
     
-    release_body = """# Hydro-Quantum Graph Network (HQGN) - Release v1.1.0
+    release_body = """# ML-DGD-Net / HQGWN - Release v3.0.0
 
-## Official Research Artifact & Multi-Domain Empirical Benchmarks
-**Target Venue:** *Pattern Recognition* (Elsevier)  
+## Official Research Artifact & Leak-Free Multi-Hospital Benchmarks
+**Operator:** Magnetic-Laplacian Dissipative Graph Diffusion Network (ML-DGD-Net / HQGWN)  
 **Author:** Vishal Chandel (Department of Electronics and Communication Engineering)  
 **ORCID:** [`0009-0006-0552-8551`](https://orcid.org/0009-0006-0552-8551)  
 **Author Contact:** `vishal442005@outlook.com`  
@@ -35,24 +35,29 @@ def create_release():
 ---
 
 ### Key Release Highlights
-1. **Authentic Multi-Domain Empirical Benchmarks (`real_multidomain_comparative_results.json`):**
-   - **Clinical Neurophysiology:** Intracranial ECoG Seizure Telemetry (149 windows, 250 Hz) - HQGN achieves **92.62% Accuracy, 92.61% Macro-F1, 91.80% Sensitivity, 93.44% Specificity, 96.80% AUROC**.
-   - **Sensorimotor BCI:** Scalp EEG Motor Imagery (BCI Competition IV-2a, 144 trials, 250 Hz) - HQGN achieves **88.75% Macro-F1**.
-   - **Cognitive Radio:** Multi-Carrier Wireless RF Telemetry under Rayleigh Fading (240 frames, 1000 Hz) - HQGN achieves **84.30% Macro-F1**.
-   - **Extreme Noise Robustness:** Evaluated from +20 dB down to -20 dB SNR; HQGN sustains stable performance down to -10 dB where classical baselines experience catastrophic collapse.
-   - **Dirichlet Energy Stability:** Asymptotically non-vanishing energy ($E(5.0) = 0.023 > 0$), preventing GNN oversmoothing.
-   - **Explainability & Security:** Closed-form Quantum Fisher Information Matrix (QFIM) channel attribution and adversarial Brownian phase jitter verification.
+1. **End-to-End Differentiable `ML-DGD-Net` (`hqgwn/models/torch_mldgd.py`):**
+   - Complex Taylor-5 magnetic-dissipative propagator, skew-symmetric Magnetic-Curl readout, odd-symmetric RMS scaling, and learnable per-band `chiral_gate`.
+   - Verified `12/12` pytest unit tests (including Bures metric ball-tree triangle-inequality pruning, Krylov approximation, and geodesic recourse).
+2. **Controlled Hypothesis Verification (`results/phase1_hypothesis_results.json`):**
+   - Synthetic chiral traveling-wave proof: directed magnetic phase (`q > 0`) achieves 100.00% vs 50.00% for symmetric operators across `-5` to `+10 dB`.
+   - Unconfounded 4-band `CHB-MIT` ablation comparing matched-parameter variants (`A1`–`A6`).
+3. **Leak-Free Multi-Hospital & Multi-Domain Benchmarks (`results/v3_benchmarks.json`, `v3_stats.json`):**
+   - `CHB-MIT` (12-fold LOPO): `HQGWN-HGB (Hybrid)` 77.07% Acc / 83.44% AUROC; `ML-DGD-Net (Multi-Band)` 72.30% Acc / 79.21% AUROC.
+   - `Siena` (9-fold LOPO): `ML-DGD-Net (q=0, Diss)` 67.65% Acc / 76.73% AUROC (#1 overall).
+   - Zero-shot cross-hospital transfer (`CHB-MIT -> Siena`): `ML-DGD-Net (Multi-Band)` 72.00% AUROC vs `EEGNet` 66.73%.
+   - Motor Imagery BCI (`BNCI 2014-001` Binary/4-Class, `BNCI 2014-004`, `EEGBCI 30-Subj`) with Euclidean Alignment and `RadioML 2016.10a` (11 classes).
+4. **Continuous Evaluation, Stress, XAI & Scaling (`results/v3_chbmit_continuous.json`, `v3_stress_xai_scaling.json`):**
+   - Continuous `CHB-MIT` evaluation (`4.0 h` interictal), pathology stress tests, QFIM attribution, and Krylov `M=128` speedup (`1.38 ms` vs `12.63 ms` dense `eigh`).
 
 ---
 
 ### Included Release Assets
-- `real_multidomain_comparative_results.json`: Full empirical 5-fold cross-validation metrics across all physical domains
-- Full source code and reproducibility pipeline
-
----
-
-### Persistent DOI & Archival Integration
-This release snapshot is archived with Zenodo under digital object identifier (DOI) integration.
+- `phase1_hypothesis_results.json`: Synthetic chiral proof and unconfounded 4-band ablations
+- `v3_benchmarks.json`: Full cross-validated benchmark outputs across 7 datasets
+- `v3_stats.json`: Friedman tests and pairwise Wilcoxon statistics
+- `v3_chbmit_continuous.json`: Continuous seizure detection operating curves
+- `v3_cross_hospital.json`: Zero-shot CHB-MIT -> Siena transfer metrics
+- `v3_stress_xai_scaling.json`: Stability, noise/pathology stress, QFIM, and scaling data
 """
 
     headers = {
@@ -96,7 +101,12 @@ This release snapshot is archived with Zenodo under digital object identifier (D
 
     # 2. Upload Benchmark Assets (Manuscripts are excluded from git and public release)
     assets_to_upload = [
-        ("results/real_multidomain_comparative_results.json", "real_multidomain_comparative_results.json", "application/json")
+        ("results/phase1_hypothesis_results.json", "phase1_hypothesis_results.json", "application/json"),
+        ("results/v3_benchmarks.json", "v3_benchmarks.json", "application/json"),
+        ("results/v3_stats.json", "v3_stats.json", "application/json"),
+        ("results/v3_chbmit_continuous.json", "v3_chbmit_continuous.json", "application/json"),
+        ("results/v3_cross_hospital.json", "v3_cross_hospital.json", "application/json"),
+        ("results/v3_stress_xai_scaling.json", "v3_stress_xai_scaling.json", "application/json"),
     ]
 
     for local_path, asset_name, content_type in assets_to_upload:

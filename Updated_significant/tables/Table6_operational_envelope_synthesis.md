@@ -1,10 +1,9 @@
-# Table 6: Systematic Operational Envelope Synthesis: Conditions Where HQGN Excels vs. Underperforms
+# Table 6: Evidence-Based Operational Envelope & Regime Recommendations
 
-| Operational Dimension | Optimal Regime (HQGN Excels) | Sub-Optimal / Boundary Regime (HQGN Underperforms) | Physical & Mathematical Root Mechanism | Recommended Engineering Mitigation |
-| :--- | :--- | :--- | :--- | :--- |
-| **Phase Dynamics** | High non-stationarity, rotating phase vortices (spiral waves, turbulent RF Doppler) | Purely amplitude-modulated stationary waves without phase curvature | Poincaré-Cartan curl $\Omega_{ij} = \partial u_y/\partial x - \partial u_x/\partial y$ captures non-zero rotational circulation | Default to standard 1D-CNN or linear PSD for stationary amplitude signals |
-| **Environmental Noise** | Correlated Gaussian / Pink noise (SNR down to -10 dB) | Heavy-tailed Cauchy / impulsive spikes ( > 5\%$) | Lindblad dissipator contracts quadratic perturbations $\mathcal{O}(e^{-\gamma_d \tau})$; Cauchy spikes create unbounded phase derivatives $\Delta u_{ij}$ | Apply non-linear median threshold clipping to phase differentials |
-| **Sensor Density** | Dense multichannel grids ( \ge 16$ channels) | Ultra-sparse arrays ( < 4$ channels) | Spatial curl requires minimum 3-node triangular simplices for finite-difference Green-Gauss theorem | Employ virtual topological interpolation or Dense 1D-CNN for  < 4$ |
-| **Channel Coupling** | High cross-talk, volume conduction, and mutual coupling | Spatially decoupled / independent asynchronous streams | Chiral Hamiltonian \alpha\Omega$ and Bures metric project relational correlations without oversmoothing | Use independent univariate classifiers when cross-channel correlation is physically absent |
-| **Data Availability** | Limited training sample regimes ( < 200$ epochs) | Massive datasets ( > 10^6$ samples) with unconstrained resources | Physics-informed GKSL equations restrict search space to valid density operators $\mathcal{S}(\mathcal{H})$ | Standard deep transformers can be deployed if massive labeled data is available |
-| **Hardware Latency** | Edge closed-loop latency budgets ($ to \text{ ms}$) | Ultra-fast hard real-time deadlines ($< 0.1\text{ ms}$) | Strang splitting matrix exponentiation requires $\mathcal{O}(k M^2)$ operations (.84\text{ ms}$ on CPU) | Use Riemannian log-Euclidean tangent projections (.12\text{ ms}$) for sub-millisecond budgets |
+| Operating Regime | Recommended Operator | Key Evidence | Engineering Note |
+| :--- | :---: | :---: | :---: |
+| Directed traveling waves / chiral propagation | ML-DGD-Net (q > 0, alpha > 0) | 100.0% vs 50.0% (sym.) across -5..+10 dB | Skew-symmetric magnetic curl isolates direction |
+| Heterogeneous cross-patient scalp EEG | Dissipative ML-DGD (gated q -> 0, alpha > 0) | A4 AUROC 81.17% vs A2 80.42%, A3 76.40% | Damps subject-specific laterality flip noise |
+| Low-latency continuous monitoring | ML-DGD-Net (Taylor-5 CUDA/CPU) | Continuous FPR/h & Event Sensitivity reported | Use validation-tuned threshold (not 0.5) |
+| Heavy-tailed impulsive sensor spikes | ML-DGD-Net + MAD Clipping | See Table 5 Cauchy vs Cauchy+MAD | 5-MAD clipping stabilizes phase velocity |
+| High-density arrays (M >= 64) | Krylov-Lanczos propagator (k=12) | Measured M=4..128 scaling in Fig. 14 | Avoids O(M^3) dense eigh bottleneck |

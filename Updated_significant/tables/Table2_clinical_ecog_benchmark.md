@@ -1,10 +1,17 @@
-# Table 2: Real Human Clinical Intracranial ECoG Seizure Benchmark (5-Fold Stratified Cross-Validation)
+# Table 2: CHB-MIT (12-Fold LOPO) Benchmark (Fair GPU Training & Holm-Bonferroni Stats)
 
-| Model Paradigm | Accuracy (%) | Macro-F1 (%) | Sensitivity (%) | Specificity (%) | AUROC (%) | Inference Latency |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Dense 1D-CNN *(Schirrmeister et al. 2017)* | .31 \pm 2.63$ | .26 \pm 2.72$ | .25 \pm 4.81$ | .67 \pm 3.67$ | .02 \pm 2.71$ | .68$ ms |
-| Dynamic ST-GCN *(Hajisafi et al. 2024)* | .95 \pm 2.60$ | .92 \pm 2.58$ | .58 \pm 4.47$ | .48 \pm 3.30$ | .87 \pm 2.64$ | .52$ ms |
-| Unitary CTQW-GNN *(Zhan et al. 2026)* | .54 \pm 3.35$ | .50 \pm 3.35$ | .42 \pm 5.41$ | .38 \pm 4.32$ | .21 \pm 2.90$ | .98$ ms |
-| Dissipative OQW *(Linck et al. 2026)* | .91 \pm 1.72$ | .83 \pm 1.78$ | .92 \pm 7.39$ | .95 \pm 7.15$ | .47 \pm 2.44$ | .29$ ms |
-| Riemannian Covariance *(Barachant et al. 2012)* | .68 \pm 1.49$ | .06 \pm 0.65$ | .00 \pm 0.00$ | .00 \pm 0.00$ | .33 \pm 21.14$ | **.12$ ms** |
-| **Proposed HQGN** | **.62 \pm 3.26$** | **.61 \pm 3.26$** | **.58 \pm 3.25$** | **.90 \pm 5.38$** | **.85 \pm 1.85$** | .84$ ms |
+| Model Paradigm | Acc (%) | Bal Acc (%) | Macro-F1 (%) | AUROC (%) | PR-AUC (%) | p_holm vs ML-DGD | Lat (ms) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| HQGWN-HGB (Hybrid) | 77.07 +/- 5.73 | 74.34 | 74.47 | 83.44 | 88.34 | 0.6250 | 0.412 |
+| ML-DGD-Net (Multi-Band) | 72.30 +/- 8.75 | 70.95 | 70.14 | 79.21 | 85.02 | - | 0.443 |
+| ML-DGD-Net (q=0, Diss) | 72.09 +/- 9.70 | 70.70 | 69.81 | 78.96 | 84.83 | 1.0000 | 1.243 |
+| Dir-GNN | 72.02 +/- 8.17 | 69.84 | 69.30 | 78.23 | 84.31 | 1.0000 | 0.025 |
+| MagNet | 70.21 +/- 6.98 | 68.62 | 67.31 | 77.60 | 84.82 | 1.0000 | 0.049 |
+| SigMaNet | 72.18 +/- 8.26 | 67.99 | 66.47 | 75.09 | 81.38 | 1.0000 | 0.053 |
+| Riemann-TSM | 69.91 +/- 9.86 | 67.71 | 66.65 | 74.65 | 83.58 | 1.0000 | 0.907 |
+| ST-GCN | 59.65 +/- 14.65 | 63.42 | 57.08 | 72.91 | 79.92 | 0.1113 | 0.160 |
+| FB-Riemann-TSM | 64.74 +/- 11.37 | 65.20 | 62.64 | 72.02 | 81.58 | 1.0000 | 5.463 |
+| EEGNet | 67.76 +/- 12.33 | 65.82 | 64.50 | 71.58 | 81.30 | 1.0000 | 0.875 |
+| ShallowConvNet | 65.69 +/- 10.45 | 64.25 | 62.33 | 71.25 | 80.10 | 1.0000 | 0.967 |
+| Riemann-MDM | 63.84 +/- 10.67 | 62.58 | 60.38 | 70.09 | 79.41 | 0.2310 | 0.984 |
+| CSP+LDA | 65.68 +/- 6.78 | 60.67 | 59.67 | 69.66 | 79.46 | 1.0000 | 0.203 |

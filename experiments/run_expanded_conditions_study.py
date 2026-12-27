@@ -82,7 +82,11 @@ def inject_impulsive_cauchy_noise(X, prob=0.03, scale=3.0):
 
 def load_clinical_ecog_subsample():
     """Load clinical ECoG dataset for rapid multi-condition stress benchmarking."""
-    vhdr = r"C:\Users\Visha\mne_data\MNE-epilepsy-ecog-data\sub-pt1\ses-presurgery\ieeg\sub-pt1_ses-presurgery_task-ictal_ieeg.vhdr"
+    from hqgwn.data.loaders import get_mne_data_dir
+    mne_root = get_mne_data_dir()
+    if mne_root is None:
+        raise FileNotFoundError("MNE_DATA directory not found; set MNE_DATA environment variable.")
+    vhdr = str(mne_root / "MNE-epilepsy-ecog-data" / "sub-pt1" / "ses-presurgery" / "ieeg" / "sub-pt1_ses-presurgery_task-ictal_ieeg.vhdr")
     try:
         import mne
         raw = mne.io.read_raw_brainvision(vhdr, preload=True, verbose=False)
